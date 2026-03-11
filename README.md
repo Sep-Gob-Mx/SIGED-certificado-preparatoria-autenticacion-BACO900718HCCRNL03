@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-BACO900718HCCRNL03
+BACO900718HCCRNL03
